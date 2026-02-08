@@ -1,0 +1,757 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000000000000000000012 /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* APIError.swift */; };
+		B10000000000000000000024 /* AddAppSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000023 /* AddAppSheet.swift */; };
+		B1000000000000000000003C /* AddFeedSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003B /* AddFeedSheet.swift */; };
+		B1000000000000000000001E /* AppCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001D /* AppCategory.swift */; };
+		B10000000000000000000026 /* AppGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000025 /* AppGridView.swift */; };
+		B10000000000000000000022 /* AppGridViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000021 /* AppGridViewModel.swift */; };
+		B10000000000000000000044 /* AppManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000043 /* AppManagementView.swift */; };
+		B10000000000000000000028 /* AppTileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000027 /* AppTileView.swift */; };
+		B10000000000000000000004 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003 /* CardView.swift */; };
+		B1000000000000000000000C /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000B /* Color+Extensions.swift */; };
+		B1000000000000000000002A /* DashboardSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000029 /* DashboardSection.swift */; };
+		B1000000000000000000002C /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002B /* DashboardView.swift */; };
+		B1000000000000000000000E /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000D /* Date+Extensions.swift */; };
+		B10000000000000000000046 /* FeedManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000045 /* FeedManagementView.swift */; };
+		B10000000000000000000014 /* HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* HTTPClient.swift */; };
+		B10000000000000000000020 /* HomelabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001F /* HomelabApp.swift */; };
+		B10000000000000000000006 /* IconPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000005 /* IconPickerView.swift */; };
+		B10000000000000000000002 /* LaunchPadApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001 /* LaunchPadApp.swift */; };
+		B10000000000000000000030 /* MonitoringViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002F /* MonitoringViewModel.swift */; };
+		B1000000000000000000003E /* NewsFeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003D /* NewsFeedView.swift */; };
+		B1000000000000000000003A /* NewsFeedViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000039 /* NewsFeedViewModel.swift */; };
+		B10000000000000000000016 /* PhaseTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015 /* PhaseTheme.swift */; };
+		B10000000000000000000054 /* PreviewSampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000053 /* PreviewSampleData.swift */; };
+		B10000000000000000000040 /* RSSArticleRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003F /* RSSArticleRow.swift */; };
+		B10000000000000000000034 /* RSSFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000033 /* RSSFeed.swift */; };
+		B10000000000000000000036 /* RSSItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000035 /* RSSItem.swift */; };
+		B10000000000000000000038 /* RSSParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000037 /* RSSParser.swift */; };
+		B10000000000000000000008 /* SectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007 /* SectionHeader.swift */; };
+		B1000000000000000000002E /* ServiceStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002D /* ServiceStatus.swift */; };
+		B10000000000000000000032 /* ServiceStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000031 /* ServiceStatusView.swift */; };
+		B10000000000000000000048 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000047 /* SettingsView.swift */; };
+		B10000000000000000000042 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000041 /* SettingsViewModel.swift */; };
+		B1000000000000000000000A /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000009 /* StatusBadge.swift */; };
+		B10000000000000000000010 /* String+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000F /* String+Extensions.swift */; };
+		B10000000000000000000018 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017 /* Theme.swift */; };
+		B1000000000000000000001A /* TimePhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019 /* TimePhase.swift */; };
+		B1000000000000000000001C /* TimePhaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001B /* TimePhaseManager.swift */; };
+		B1000000000000000000004A /* WeatherCondition.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000049 /* WeatherCondition.swift */; };
+		B10000000000000000000050 /* WeatherDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000004F /* WeatherDetailView.swift */; };
+		B1000000000000000000004C /* WeatherResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000004B /* WeatherResponse.swift */; };
+		B1000000000000000000004E /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000004D /* WeatherViewModel.swift */; };
+		B10000000000000000000052 /* WeatherWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000051 /* WeatherWidgetView.swift */; };
+		B20000000000000000000056 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000055 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000011 /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "APIError.swift"; sourceTree = "<group>"; };
+		A10000000000000000000023 /* AddAppSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AddAppSheet.swift"; sourceTree = "<group>"; };
+		A1000000000000000000003B /* AddFeedSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AddFeedSheet.swift"; sourceTree = "<group>"; };
+		A1000000000000000000001D /* AppCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppCategory.swift"; sourceTree = "<group>"; };
+		A10000000000000000000025 /* AppGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppGridView.swift"; sourceTree = "<group>"; };
+		A10000000000000000000021 /* AppGridViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppGridViewModel.swift"; sourceTree = "<group>"; };
+		A10000000000000000000043 /* AppManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppManagementView.swift"; sourceTree = "<group>"; };
+		A10000000000000000000027 /* AppTileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppTileView.swift"; sourceTree = "<group>"; };
+		A10000000000000000000003 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CardView.swift"; sourceTree = "<group>"; };
+		A1000000000000000000000B /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Extensions.swift"; sourceTree = "<group>"; };
+		A10000000000000000000029 /* DashboardSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardSection.swift"; sourceTree = "<group>"; };
+		A1000000000000000000002B /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardView.swift"; sourceTree = "<group>"; };
+		A1000000000000000000000D /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		A10000000000000000000045 /* FeedManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FeedManagementView.swift"; sourceTree = "<group>"; };
+		A10000000000000000000013 /* HTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HTTPClient.swift"; sourceTree = "<group>"; };
+		A1000000000000000000001F /* HomelabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomelabApp.swift"; sourceTree = "<group>"; };
+		A10000000000000000000005 /* IconPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IconPickerView.swift"; sourceTree = "<group>"; };
+		A10000000000000000000001 /* LaunchPadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LaunchPadApp.swift"; sourceTree = "<group>"; };
+		A1000000000000000000002F /* MonitoringViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MonitoringViewModel.swift"; sourceTree = "<group>"; };
+		A1000000000000000000003D /* NewsFeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NewsFeedView.swift"; sourceTree = "<group>"; };
+		A10000000000000000000039 /* NewsFeedViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NewsFeedViewModel.swift"; sourceTree = "<group>"; };
+		A10000000000000000000015 /* PhaseTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhaseTheme.swift"; sourceTree = "<group>"; };
+		A10000000000000000000053 /* PreviewSampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PreviewSampleData.swift"; sourceTree = "<group>"; };
+		A1000000000000000000003F /* RSSArticleRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RSSArticleRow.swift"; sourceTree = "<group>"; };
+		A10000000000000000000033 /* RSSFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RSSFeed.swift"; sourceTree = "<group>"; };
+		A10000000000000000000035 /* RSSItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RSSItem.swift"; sourceTree = "<group>"; };
+		A10000000000000000000037 /* RSSParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RSSParser.swift"; sourceTree = "<group>"; };
+		A10000000000000000000007 /* SectionHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SectionHeader.swift"; sourceTree = "<group>"; };
+		A1000000000000000000002D /* ServiceStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ServiceStatus.swift"; sourceTree = "<group>"; };
+		A10000000000000000000031 /* ServiceStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ServiceStatusView.swift"; sourceTree = "<group>"; };
+		A10000000000000000000047 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		A10000000000000000000041 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsViewModel.swift"; sourceTree = "<group>"; };
+		A10000000000000000000009 /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StatusBadge.swift"; sourceTree = "<group>"; };
+		A1000000000000000000000F /* String+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extensions.swift"; sourceTree = "<group>"; };
+		A10000000000000000000017 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme.swift"; sourceTree = "<group>"; };
+		A10000000000000000000019 /* TimePhase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimePhase.swift"; sourceTree = "<group>"; };
+		A1000000000000000000001B /* TimePhaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimePhaseManager.swift"; sourceTree = "<group>"; };
+		A10000000000000000000049 /* WeatherCondition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherCondition.swift"; sourceTree = "<group>"; };
+		A1000000000000000000004F /* WeatherDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherDetailView.swift"; sourceTree = "<group>"; };
+		A1000000000000000000004B /* WeatherResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherResponse.swift"; sourceTree = "<group>"; };
+		A1000000000000000000004D /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherViewModel.swift"; sourceTree = "<group>"; };
+		A10000000000000000000051 /* WeatherWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherWidgetView.swift"; sourceTree = "<group>"; };
+		A20000000000000000000055 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000057 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A20000000000000000000058 /* LaunchPad.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LaunchPad.entitlements; sourceTree = "<group>"; };
+		A30000000000000000000059 /* Launch Pad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Launch Pad.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D1000000000000000000007F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C20000000000000000000079 = {
+			isa = PBXGroup;
+			children = (
+				C1000000000000000000005A /* LaunchPad */,
+				C2000000000000000000007A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C2000000000000000000007A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A30000000000000000000059 /* Launch Pad.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C1000000000000000000005A /* LaunchPad */ = {
+			isa = PBXGroup;
+			children = (
+				C1000000000000000000005B /* Core */,
+				C10000000000000000000061 /* Features */,
+				C10000000000000000000077 /* Resources */,
+				A20000000000000000000058 /* LaunchPad.entitlements */,
+				A10000000000000000000001 /* LaunchPadApp.swift */,
+			);
+			path = "LaunchPad";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000005B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				C1000000000000000000005C /* Components */,
+				C1000000000000000000005D /* Extensions */,
+				C1000000000000000000005E /* Networking */,
+				C1000000000000000000005F /* Theme */,
+				C10000000000000000000060 /* TimePhase */,
+			);
+			path = "Core";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000005C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000003 /* CardView.swift */,
+				A10000000000000000000005 /* IconPickerView.swift */,
+				A10000000000000000000007 /* SectionHeader.swift */,
+				A10000000000000000000009 /* StatusBadge.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000005D /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000000B /* Color+Extensions.swift */,
+				A1000000000000000000000D /* Date+Extensions.swift */,
+				A1000000000000000000000F /* String+Extensions.swift */,
+			);
+			path = "Extensions";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000005E /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000011 /* APIError.swift */,
+				A10000000000000000000013 /* HTTPClient.swift */,
+			);
+			path = "Networking";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000005F /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000015 /* PhaseTheme.swift */,
+				A10000000000000000000017 /* Theme.swift */,
+			);
+			path = "Theme";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000060 /* TimePhase */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000019 /* TimePhase.swift */,
+				A1000000000000000000001B /* TimePhaseManager.swift */,
+			);
+			path = "TimePhase";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000061 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000062 /* AppGrid */,
+				C10000000000000000000066 /* Dashboard */,
+				C10000000000000000000067 /* Monitoring */,
+				C1000000000000000000006B /* NewsFeed */,
+				C10000000000000000000070 /* Settings */,
+				C10000000000000000000073 /* Weather */,
+			);
+			path = "Features";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000062 /* AppGrid */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000063 /* Models */,
+				C10000000000000000000064 /* ViewModels */,
+				C10000000000000000000065 /* Views */,
+			);
+			path = "AppGrid";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000063 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000001D /* AppCategory.swift */,
+				A1000000000000000000001F /* HomelabApp.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000064 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000021 /* AppGridViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000065 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000023 /* AddAppSheet.swift */,
+				A10000000000000000000025 /* AppGridView.swift */,
+				A10000000000000000000027 /* AppTileView.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000066 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000029 /* DashboardSection.swift */,
+				A1000000000000000000002B /* DashboardView.swift */,
+			);
+			path = "Dashboard";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000067 /* Monitoring */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000068 /* Models */,
+				C10000000000000000000069 /* ViewModels */,
+				C1000000000000000000006A /* Views */,
+			);
+			path = "Monitoring";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000068 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000002D /* ServiceStatus.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000069 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000002F /* MonitoringViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000006A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000031 /* ServiceStatusView.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000006B /* NewsFeed */ = {
+			isa = PBXGroup;
+			children = (
+				C1000000000000000000006C /* Models */,
+				C1000000000000000000006D /* Services */,
+				C1000000000000000000006E /* ViewModels */,
+				C1000000000000000000006F /* Views */,
+			);
+			path = "NewsFeed";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000006C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000033 /* RSSFeed.swift */,
+				A10000000000000000000035 /* RSSItem.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000006D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000037 /* RSSParser.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000006E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000039 /* NewsFeedViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		C1000000000000000000006F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000003B /* AddFeedSheet.swift */,
+				A1000000000000000000003D /* NewsFeedView.swift */,
+				A1000000000000000000003F /* RSSArticleRow.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000070 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000071 /* ViewModels */,
+				C10000000000000000000072 /* Views */,
+			);
+			path = "Settings";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000071 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000041 /* SettingsViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000072 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000043 /* AppManagementView.swift */,
+				A10000000000000000000045 /* FeedManagementView.swift */,
+				A10000000000000000000047 /* SettingsView.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000073 /* Weather */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000074 /* Models */,
+				C10000000000000000000075 /* ViewModels */,
+				C10000000000000000000076 /* Views */,
+			);
+			path = "Weather";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000074 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000049 /* WeatherCondition.swift */,
+				A1000000000000000000004B /* WeatherResponse.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000075 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000004D /* WeatherViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000076 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000004F /* WeatherDetailView.swift */,
+				A10000000000000000000051 /* WeatherWidgetView.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000077 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000078 /* PreviewContent */,
+				A20000000000000000000055 /* Assets.xcassets */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		C10000000000000000000078 /* PreviewContent */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000057 /* Preview Assets.xcassets */,
+				A10000000000000000000053 /* PreviewSampleData.swift */,
+			);
+			path = "PreviewContent";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D1000000000000000000007C /* LaunchPad */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D10000000000000000000081 /* Build configuration list for PBXNativeTarget "LaunchPad" */;
+			buildPhases = (
+				D1000000000000000000007D /* Sources */,
+				D1000000000000000000007F /* Frameworks */,
+				D1000000000000000000007E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LaunchPad;
+			productName = LaunchPad;
+			productReference = A30000000000000000000059 /* Launch Pad.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D1000000000000000000007B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					D1000000000000000000007C = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = D10000000000000000000080 /* Build configuration list for PBXProject "LaunchPad" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C20000000000000000000079;
+			productRefGroup = C2000000000000000000007A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D1000000000000000000007C /* LaunchPad */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D1000000000000000000007E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B20000000000000000000056 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D1000000000000000000007D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000012 /* APIError.swift in Sources */,
+				B10000000000000000000024 /* AddAppSheet.swift in Sources */,
+				B1000000000000000000003C /* AddFeedSheet.swift in Sources */,
+				B1000000000000000000001E /* AppCategory.swift in Sources */,
+				B10000000000000000000026 /* AppGridView.swift in Sources */,
+				B10000000000000000000022 /* AppGridViewModel.swift in Sources */,
+				B10000000000000000000044 /* AppManagementView.swift in Sources */,
+				B10000000000000000000028 /* AppTileView.swift in Sources */,
+				B10000000000000000000004 /* CardView.swift in Sources */,
+				B1000000000000000000000C /* Color+Extensions.swift in Sources */,
+				B1000000000000000000002A /* DashboardSection.swift in Sources */,
+				B1000000000000000000002C /* DashboardView.swift in Sources */,
+				B1000000000000000000000E /* Date+Extensions.swift in Sources */,
+				B10000000000000000000046 /* FeedManagementView.swift in Sources */,
+				B10000000000000000000014 /* HTTPClient.swift in Sources */,
+				B10000000000000000000020 /* HomelabApp.swift in Sources */,
+				B10000000000000000000006 /* IconPickerView.swift in Sources */,
+				B10000000000000000000002 /* LaunchPadApp.swift in Sources */,
+				B10000000000000000000030 /* MonitoringViewModel.swift in Sources */,
+				B1000000000000000000003E /* NewsFeedView.swift in Sources */,
+				B1000000000000000000003A /* NewsFeedViewModel.swift in Sources */,
+				B10000000000000000000016 /* PhaseTheme.swift in Sources */,
+				B10000000000000000000054 /* PreviewSampleData.swift in Sources */,
+				B10000000000000000000040 /* RSSArticleRow.swift in Sources */,
+				B10000000000000000000034 /* RSSFeed.swift in Sources */,
+				B10000000000000000000036 /* RSSItem.swift in Sources */,
+				B10000000000000000000038 /* RSSParser.swift in Sources */,
+				B10000000000000000000008 /* SectionHeader.swift in Sources */,
+				B1000000000000000000002E /* ServiceStatus.swift in Sources */,
+				B10000000000000000000032 /* ServiceStatusView.swift in Sources */,
+				B10000000000000000000048 /* SettingsView.swift in Sources */,
+				B10000000000000000000042 /* SettingsViewModel.swift in Sources */,
+				B1000000000000000000000A /* StatusBadge.swift in Sources */,
+				B10000000000000000000010 /* String+Extensions.swift in Sources */,
+				B10000000000000000000018 /* Theme.swift in Sources */,
+				B1000000000000000000001A /* TimePhase.swift in Sources */,
+				B1000000000000000000001C /* TimePhaseManager.swift in Sources */,
+				B1000000000000000000004A /* WeatherCondition.swift in Sources */,
+				B10000000000000000000050 /* WeatherDetailView.swift in Sources */,
+				B1000000000000000000004C /* WeatherResponse.swift in Sources */,
+				B1000000000000000000004E /* WeatherViewModel.swift in Sources */,
+				B10000000000000000000052 /* WeatherWidgetView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D10000000000000000000082 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASCETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D10000000000000000000083 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASCETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D10000000000000000000084 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASCETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASCETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LaunchPad/LaunchPad.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"LaunchPad/Resources/PreviewContent\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Launch Pad";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.launchpad.app;
+				PRODUCT_NAME = "Launch Pad";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D10000000000000000000085 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASCETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASCETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LaunchPad/LaunchPad.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"LaunchPad/Resources/PreviewContent\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Launch Pad";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.launchpad.app;
+				PRODUCT_NAME = "Launch Pad";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D10000000000000000000080 /* Build configuration list for PBXProject "LaunchPad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D10000000000000000000082 /* Debug */,
+				D10000000000000000000083 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D10000000000000000000081 /* Build configuration list for PBXNativeTarget "LaunchPad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D10000000000000000000084 /* Debug */,
+				D10000000000000000000085 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = D1000000000000000000007B /* Project object */;
+}
